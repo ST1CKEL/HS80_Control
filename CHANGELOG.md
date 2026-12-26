@@ -13,6 +13,9 @@ Alle nennenswerten Änderungen an HS80 Control. Das Format folgt
 ### Geändert
 - Die README ist jetzt englisch; die deutsche Fassung liegt in `README.de.md`. Beide beginnen mit einer Sprachauswahl.
 
+### Behoben
+- Negative dB-Werte für Sidetone und Mikrofonverstärkung werden korrekt an ALSA übergeben.
+
 ## [0.9.0] – 2026-11-14
 
 ### Neu
