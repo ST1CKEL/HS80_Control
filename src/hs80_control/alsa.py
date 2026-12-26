@@ -144,7 +144,7 @@ class AlsaMixer:
         environment["LC_ALL"] = "C"
         try:
             result = subprocess.run(
-                [self.executable, "-c", str(card), *arguments],
+                [self.executable, "-c", str(card), "--", *arguments],
                 check=False,
                 text=True,
                 capture_output=True,
